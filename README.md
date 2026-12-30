@@ -88,6 +88,18 @@ Based on the analysis, developed recommendations focused on:
 - The absence of transaction dates restricted the analysis of purchasing behaviour over time.
 - The findings are observational and cannot establish a causal relationship between discounts and customer loyalty.
 
+## Running the Project
+
+To reproduce the analysis:
+
+1. Place the original dataset (`Dataset.csv`) in the project directory.
+2. Run `clean_dataset.py` to clean and preprocess the data.
+3. Run `build_features.py` to generate the engineered features and SQLite database.
+4. Execute the queries in `queries.sql` using the generated database.
+
+**Note:** The original dataset is not included in this repository.
+
+
 ## Project Files
 
 | File | Description |
